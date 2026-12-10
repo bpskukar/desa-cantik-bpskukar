@@ -17,6 +17,9 @@
    CATATAN 2024: sejumlah pemberitaan menyebut Loa Duri Ilir "peringkat 23
    nasional". Menurut BPS Kabupaten Kutai Kartanegara angka itu tidak tepat;
    capaiannya adalah terbaik se-Kalimantan Timur. Jangan ditambahkan kembali.
+   CATATAN 2025–2026: capaian nasional Batuah (2025) dan Sumber Sari (2026)
+   ditulis "Terbaik Nasional" tanpa angka peringkat, sesuai arahan kantor
+   (Desember 2026). Jangan tambahkan angka peringkat kembali.
    ========================================================================== */
 window.DESCAN = {
 
@@ -25,7 +28,7 @@ window.DESCAN = {
     tahunMulai: 2022,
     totalDesa: 10,                 /* 5 (2022) + 1 (2024) + 1 (2025) + 3 (2026) */
     juaraKaltim: 3,                /* 2024, 2025, 2026 */
-    capaianNasional: "6 besar nasional",
+    capaianNasional: "Terbaik Nasional",
     catatan: "Angka pada halaman ini merangkum pembinaan Desa Cinta Statistik oleh BPS Kabupaten Kutai Kartanegara. Nama desa binaan dan capaiannya dirujuk dari pemberitaan resmi pemerintah daerah dan media kredibel — tautannya ada di tiap tahun."
   },
 
@@ -64,9 +67,9 @@ window.DESCAN = {
     },
     {
       tahun: "2025", jumlah: 1, judul: "Desa Batuah",
-      isi: "Capaian tertinggi sejauh ini. Batuah tidak hanya terbaik se-Kalimantan Timur, tetapi juga menembus peringkat enam nasional — bukti bahwa pendampingan yang tekun di satu desa bisa berbicara di tingkat pusat.",
+      isi: "Capaian tertinggi sejauh ini. Batuah tidak hanya terbaik se-Kalimantan Timur, tetapi juga meraih predikat Terbaik Nasional — bukti bahwa pendampingan yang tekun di satu desa bisa berbicara di tingkat pusat.",
       desa: [{ nama: "Batuah", kecamatan: "Loa Janan", catatan: "" }],
-      peringkat: "nasional", prestasi: "Terbaik se-Kaltim · Peringkat 6 nasional",
+      peringkat: "nasional", prestasi: "Terbaik se-Kaltim · Terbaik Nasional",
       rujukan: [
         { judul: "Desa Batuah Kukar Buktikan Tata Kelola Data Terbaik, Raih Penghargaan Desa Cantik BPS RI", penerbit: "Berita Kaltim", tanggal: "29 Oktober 2025",
           url: "https://beritakaltim.co/2025/10/29/desa-batuah-kukar-buktikan-tata-kelola-data-terbaik-raih-penghargaan-desa-cantik-bps-ri/" },
@@ -80,13 +83,13 @@ window.DESCAN = {
     },
     {
       tahun: "2026", jumlah: 3, judul: "Tiga desa binaan, Sumber Sari melaju",
-      isi: "Mengikuti sasaran nasional tiga desa/kelurahan per kabupaten/kota, dan ketiganya sengaja dipilih dari satu kecamatan — Loa Kulu — agar pendampingan lebih efisien. Dicanangkan Wakil Gubernur Kalimantan Timur pada 13 Mei 2026. Sumber Sari kini masuk 15 besar nasional, satu-satunya wakil Kalimantan Timur; penilaian akhir dan penganugerahan berlangsung September 2026.",
+      isi: "Mengikuti sasaran nasional tiga desa/kelurahan per kabupaten/kota, dan ketiganya sengaja dipilih dari satu kecamatan — Loa Kulu — agar pendampingan lebih efisien. Dicanangkan Wakil Gubernur Kalimantan Timur pada 13 Mei 2026. Sumber Sari meraih predikat Terbaik Nasional dan menjadi satu-satunya wakil Kalimantan Timur.",
       desa: [
-        { nama: "Sumber Sari",   kecamatan: "Loa Kulu", catatan: "15 besar nasional" },
+        { nama: "Sumber Sari",   kecamatan: "Loa Kulu", catatan: "Terbaik Nasional" },
         { nama: "Loa Kulu Kota", kecamatan: "Loa Kulu", catatan: "lokasi pencanangan" },
         { nama: "Ponoragan",     kecamatan: "Loa Kulu", catatan: "" }
       ],
-      peringkat: "kaltim", prestasi: "Terbaik se-Kaltim · 15 besar nasional",
+      peringkat: "nasional", prestasi: "Terbaik se-Kaltim · Terbaik Nasional",
       berjalan: true,
       rujukan: [
         { judul: "Sumber Sari Masuk 15 Besar Nasional Desa Cantik", penerbit: "Berita Alternatif", tanggal: "9 September 2026",

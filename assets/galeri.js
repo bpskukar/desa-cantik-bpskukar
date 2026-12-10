@@ -25,7 +25,7 @@ window.FOTO = [
   { berkas: "penghargaan-loa-duri-ilir.jpg", kelompok: "penghargaan", tahun: "2024",
     judul: "Penyerahan penghargaan Desa Cantik kepada Desa Loa Duri Ilir — terbaik se-Kalimantan Timur" },
   { berkas: "penghargaan-batuah-bps-ri.jpg", kelompok: "penghargaan", tahun: "2025",
-    judul: "Delegasi Desa Batuah di kantor BPS RI, Jakarta — penerimaan penghargaan peringkat 6 nasional" },
+    judul: "Delegasi Desa Batuah di kantor BPS RI, Jakarta — penerimaan penghargaan Terbaik Nasional" },
 
   /* ---------------- monitoring & pembinaan ---------------- */
   { berkas: "monev-2024-perjalanan-sungai.jpg", kelompok: "pembinaan", tahun: "2024",
