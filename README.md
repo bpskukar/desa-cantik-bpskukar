@@ -11,7 +11,7 @@ Situs ini memuat dua hal:
 2. **Kelas Statistik Desa** — 15 modul belajar mandiri dengan 106 soal latihan,
    terbuka untuk siapa saja, tanpa pendaftaran.
 
-Alamat: <https://bpskukar.github.io/desa-cantik-bpskukar/>
+Alamat: <https://pintar.datakukar.com/desa-cantik-bpskukar/>
 
 ---
 
@@ -125,7 +125,7 @@ baik untuk jawaban benar maupun salah.
 
 ## Hubungan dengan repositori lain
 
-Empat repositori, satu domain `bpskukar.github.io`:
+Empat repositori, satu domain `pintar.datakukar.com`:
 
 | Repositori | Alamat |
 |---|---|
