@@ -13,22 +13,21 @@
 img { display:block; }
 
 /* ---------------- bagian ---------------- */
-.blok { padding:68px 0; }
-.blok--sunk { background:var(--panel); border-block:1px solid var(--line); }
-h2.sec { font:800 clamp(1.45rem,2.8vw,1.95rem)/1.2 var(--f-disp); letter-spacing:-.024em; margin:0 0 10px; text-wrap:balance; }
-.sec__note { color:var(--ink-2); margin:0 0 30px; max-width:70ch; }
-@media (min-width:981px) { .hero .hpanel { min-height:292px; } }   /* dipesan sejak awal: hero tidak bergeser saat angka terisi */
-.mini__value--teks { font-size:1.16rem; line-height:1.2; }
-.mini__value--emas { color:var(--emas-teks); }
+.blok { padding:30px 0 32px; }
+.blok#capaian { padding-top:44px; }
+.blok:last-of-type { padding-bottom:64px; }
+h2.sec { font:800 clamp(1.3rem,2.2vw,1.55rem)/1.2 var(--f-disp); letter-spacing:-.022em; margin:0 0 6px; text-wrap:balance; }
+.sec__note { color:var(--ink-2); font-size:15px; margin:0 0 22px; max-width:70ch; }
+.hero__aksi .btn { white-space:nowrap; }
+#capaianAngka { min-height:128px; } #capaianNote { min-height:72px; } #linimasa { min-height:677px; }   /* dipesan sejak awal: isi tidak bergeser saat angka terisi */
 
 .kartu { background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:24px; box-shadow:var(--bayang); }
-.blok--sunk .kartu { background:var(--bg); border-color:transparent; box-shadow:none; }
 .kartu h3 { margin:0 0 10px; font-size:17px; font-weight:800; letter-spacing:-.012em; }
 .kartu p { margin:0; color:var(--ink-2); font-size:15px; }
 .kartu ul, .kartu ol { margin:0; padding-left:19px; color:var(--ink-2); font-size:15px; display:grid; gap:7px; }
 .kartu p + ol, .kartu p + ul { margin-top:12px; }
 .kartu--taut { display:flex; flex-direction:column; align-items:flex-start; text-decoration:none; color:inherit; transition:background-color .15s; }
-.blok--sunk .kartu--taut:hover { background:var(--rupa-wash); }
+.kartu--taut:hover { background:var(--rupa-wash); }
 .kartu--taut h3 { font-size:1.28rem; margin-bottom:8px; }
 .kartu--taut p { margin-bottom:18px; } .kartu--taut .btn { margin-top:auto; }
 .kartu__k { font:700 13.5px/1.4 var(--f-disp); color:var(--rupa-teks); margin-bottom:6px; } .kartu__k--emas { color:var(--emas-teks); }
@@ -100,7 +99,7 @@ h2.sec { font:800 clamp(1.45rem,2.8vw,1.95rem)/1.2 var(--f-disp); letter-spacing
 .rujuk li a { font-weight:500; line-height:1.45; display:block; }
 .rujuk li span { display:block; color:var(--ink-3); font-size:13px; margin-top:2px; }
 
-@media (max-width:860px) { .blok { padding:48px 0; } .galeri { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:860px) { .blok { padding:24px 0 26px; } #capaianAngka { min-height:228px; } #linimasa { min-height:800px; } .galeri { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:560px) {
   .galeri, .galeri--dua { grid-template-columns:minmax(0,1fr); } .foto--lebar { grid-column:auto; } .foto--lebar img { aspect-ratio:4/3; }
   .lini::before { left:21px; } .lini__i { padding-left:58px; } .lini__t { width:44px; font-size:12.5px; } .lencana { margin-left:0; margin-top:5px; display:table; }
