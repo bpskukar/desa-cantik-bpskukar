@@ -21,9 +21,8 @@ Alamat: <https://pintar.datakukar.com/desa-cantik-bpskukar/>
 |---|---|
 | `index.html` | Beranda: capaian, pengenalan Desa Cantik, proses pembinaan, galeri foto |
 | `kelas.html` | Kelas Statistik Desa: daftar modul dan pembaca modul |
-| `assets/dc.css` | Sistem tampilan (warna hijau desa, kartu, lini masa, kaki halaman) |
+| `assets/dc.css` | Komponen khas situs ini (kartu, lini masa, tahapan, galeri); tema dasarnya dari `/assets/pintar.css` |
 | `assets/kelas.css` | Tampilan khusus halaman kelas: kartu modul, pembaca, latihan |
-| `assets/pintar.js` | Bilah PINTAR Kukar & penyelaras tema — **sama persis di keempat repositori** |
 | `assets/capaian.js` | Data capaian: ringkasan, lini masa per tahun, syarat, tahapan pembinaan |
 | `assets/galeri.js` | Daftar foto kegiatan (lihat "Menambah foto" di bawah) |
 | `assets/kelas.js` | Mesin pembaca modul: penggambar isi, latihan, kemajuan belajar, rute |
@@ -134,8 +133,8 @@ Empat repositori, satu domain `pintar.datakukar.com`:
 | `katalog-data-bpskukar` | `/katalog-data-bpskukar/` |
 | `desa-cantik-bpskukar` | `/desa-cantik-bpskukar/` ← repositori ini |
 
-`assets/pintar.js` **identik di keempat repositori**. Bila salah satu diubah,
-ketiganya yang lain harus ikut diperbarui agar menu tetap selaras.
+Bilah menu, warna, huruf, dan kaki halaman berasal dari `/assets/pintar.js` dan
+`/assets/pintar.css` di repositori `bpskukar.github.io` — satu salinan untuk keempat situs.
 
 Situs ini juga memakai asisten **Tanya PST** dari repositori katalog
 (`/katalog-data-bpskukar/assets/asisten.js`) — tidak ada salinannya di sini.
