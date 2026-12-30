@@ -23,9 +23,9 @@ window.FOTO = [
 
   /* ---------------- penghargaan ---------------- */
   { berkas: "penghargaan-loa-duri-ilir.jpg", kelompok: "penghargaan", tahun: "2024",
-    judul: "Penyerahan penghargaan Desa Cantik kepada Desa Loa Duri Ilir — terbaik se-Kalimantan Timur" },
+    judul: "Penyerahan penghargaan Desa Cantik kepada Desa Loa Duri Ilir, terbaik se-Kalimantan Timur" },
   { berkas: "penghargaan-batuah-bps-ri.jpg", kelompok: "penghargaan", tahun: "2025",
-    judul: "Delegasi Desa Batuah di kantor BPS RI, Jakarta — penerimaan penghargaan Terbaik Nasional" },
+    judul: "Delegasi Desa Batuah di kantor BPS RI, Jakarta, penerimaan penghargaan Terbaik Nasional" },
 
   /* ---------------- monitoring & pembinaan ---------------- */
   { berkas: "monev-2024-perjalanan-sungai.jpg", kelompok: "pembinaan", tahun: "2024",
@@ -47,26 +47,26 @@ window.FOTO = [
 
   /* ---------------- profil desa binaan dalam angka ---------------- */
   { berkas: "infografis-batuah.jpg", kelompok: "profil", tahun: "binaan 2025", utuh: true,
-    judul: "Desa Batuah, Kecamatan Loa Janan — sarana pendidikan terlengkap di antara desa binaan" },
+    judul: "Desa Batuah, Kecamatan Loa Janan: sarana pendidikan terlengkap di antara desa binaan" },
   { berkas: "infografis-loa-duri-ilir.jpg", kelompok: "profil", tahun: "binaan 2024", utuh: true,
-    judul: "Desa Loa Duri Ilir, Kecamatan Loa Janan — desa peternakan dengan BUMDes terbesar" },
+    judul: "Desa Loa Duri Ilir, Kecamatan Loa Janan: desa peternakan dengan BUMDes terbesar" },
   { berkas: "infografis-loa-janan-ulu.jpg", kelompok: "profil", tahun: "binaan 2022", utuh: true,
-    judul: "Desa Loa Janan Ulu, Kecamatan Loa Janan — pusat layanan kecamatan" },
+    judul: "Desa Loa Janan Ulu, Kecamatan Loa Janan: pusat layanan kecamatan" },
   { berkas: "infografis-jawa.jpg", kelompok: "profil", tahun: "binaan 2022", utuh: true,
-    judul: "Kelurahan Jawa, Kecamatan Sanga-Sanga — seluruh keluarga berlistrik PLN" },
+    judul: "Kelurahan Jawa, Kecamatan Sanga-Sanga: seluruh keluarga berlistrik PLN" },
   { berkas: "infografis-maluhu.jpg", kelompok: "profil", tahun: "binaan 2022", utuh: true,
-    judul: "Kelurahan Maluhu, Kecamatan Tenggarong — musyawarah kelurahan terbanyak, 15 kali setahun" },
+    judul: "Kelurahan Maluhu, Kecamatan Tenggarong: musyawarah kelurahan terbanyak, 15 kali setahun" },
   { berkas: "infografis-sungai-payang.jpg", kelompok: "profil", tahun: "binaan 2022", utuh: true,
-    judul: "Desa Sungai Payang, Kecamatan Loa Kulu — potensi wisata yang terus berkembang" },
+    judul: "Desa Sungai Payang, Kecamatan Loa Kulu: potensi wisata yang terus berkembang" },
   { berkas: "infografis-pela.jpg", kelompok: "profil", tahun: "binaan 2022", utuh: true,
-    judul: "Desa Pela, Kecamatan Kota Bangun — desa wisata pesut Mahakam" }
+    judul: "Desa Pela, Kecamatan Kota Bangun: desa wisata pesut Mahakam" }
 ];
 
 /* Judul tiap bagian galeri, berurutan. Kelompok yang tidak punya isi otomatis
    tidak ditampilkan, jadi daftar ini aman dibiarkan apa adanya. */
 window.FOTO_KELOMPOK = [
   ["penghargaan", "Penghargaan", "Capaian yang dibawa pulang desa binaan Kutai Kartanegara."],
-  ["pembinaan",   "Monitoring dan pembinaan", "Pendampingan Desa Cinta Statistik di lapangan — dari perjalanan menyusuri sungai sampai papan statistik yang disusun desa sendiri."],
+  ["pembinaan",   "Monitoring dan pembinaan", "Pendampingan Desa Cinta Statistik di lapangan, dari perjalanan menyusuri sungai sampai papan statistik yang disusun desa sendiri."],
   ["profil",      "Desa binaan dalam angka", "Profil singkat tiap desa dan kelurahan binaan, disusun dari data yang mereka kelola sendiri. Klik untuk membuka ukuran penuh."]
 ];
 

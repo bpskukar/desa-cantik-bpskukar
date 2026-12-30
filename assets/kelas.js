@@ -126,7 +126,7 @@
       '<div class="art__m">' + esc(m.menit) + " menit baca · " + m.soal.length + " soal latihan</div>" +
       '<div class="art__isi">' + m.isi.map(blok).join("") + "</div>" +
       (m.sumber ? '<p class="sumber sumber--kaki">Sumber materi: ' + m.sumber + "</p>" : "") +
-      '<section class="lat"><h2>Latihan</h2><p class="lat__r">Jawaban salah tetap dijelaskan — justru di situ letak kesalahpahaman yang paling sering terjadi.</p>' +
+      '<section class="lat"><h2>Latihan</h2><p class="lat__r">Setiap jawaban disertai penjelasan, termasuk jawaban yang salah.</p>' +
       m.soal.map(function (s, k) {
         var dipilih = p.jawab[k];
         return '<div class="soal" data-s="' + k + '"><div class="soal__t"><b>' + (k + 1) + ".</b> " + s.t + "</div>" +
@@ -145,7 +145,7 @@
       '<nav class="art__nav">' +
         (i > 0 ? '<a class="btn btn--polos btn--kecil" href="#modul/' + seri[i - 1].id + '">← ' + esc(seri[i - 1].judul) + "</a>" : '<span></span>') +
         (i < seri.length - 1 ? '<a class="btn btn--hijau btn--kecil" href="#modul/' + seri[i + 1].id + '">' + esc(seri[i + 1].judul) + " →</a>"
-          : '<a class="btn btn--hijau btn--kecil" href="#">Selesai — kembali ke daftar modul</a>') +
+          : '<a class="btn btn--hijau btn--kecil" href="#">Selesai, kembali ke daftar modul</a>') +
       "</nav></article></div>" +
       '<aside class="baca__sisi"><b>' + esc(JALUR[m.jalur].nama) + "</b><ol>" + seri.map(function (x) {
         return '<li><a href="#modul/' + x.id + '"' + (x === m ? ' aria-current="page"' : "") + ">" + esc(x.judul) + (tuntas(x) ? " ✓" : "") + "</a></li>";

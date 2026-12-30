@@ -29,7 +29,7 @@ window.DESCAN = {
     totalDesa: 10,                 /* 5 (2022) + 1 (2024) + 1 (2025) + 3 (2026) */
     juaraKaltim: 3,                /* 2024, 2025, 2026 */
     capaianNasional: "Terbaik Nasional",
-    catatan: "Angka pada halaman ini merangkum pembinaan Desa Cinta Statistik oleh BPS Kabupaten Kutai Kartanegara. Nama desa binaan dan capaiannya dirujuk dari pemberitaan resmi pemerintah daerah dan media kredibel — tautannya ada di tiap tahun."
+    catatan: "Angka pada halaman ini merangkum pembinaan Desa Cinta Statistik oleh BPS Kabupaten Kutai Kartanegara. Nama desa binaan dan capaiannya dirujuk dari pemberitaan resmi pemerintah daerah dan media kredibel. Tautannya ada di tiap tahun."
   },
 
   /* -------- lini masa pembinaan -------- */
@@ -53,7 +53,7 @@ window.DESCAN = {
     },
     {
       tahun: "2024", jumlah: 1, judul: "Desa Loa Duri Ilir",
-      isi: "Pembinaan dipusatkan pada satu desa agar pendampingannya lebih dalam. Hasilnya Loa Duri Ilir menjadi Desa Cantik terbaik se-Kalimantan Timur.",
+      isi: "Tahun ini satu desa yang dibina. Loa Duri Ilir menjadi Desa Cantik terbaik se-Kalimantan Timur.",
       desa: [{ nama: "Loa Duri Ilir", kecamatan: "Loa Janan", catatan: "" }],
       peringkat: "kaltim", prestasi: "Terbaik se-Kalimantan Timur",
       rujukan: [
@@ -67,7 +67,7 @@ window.DESCAN = {
     },
     {
       tahun: "2025", jumlah: 1, judul: "Desa Batuah",
-      isi: "Capaian tertinggi sejauh ini. Batuah tidak hanya terbaik se-Kalimantan Timur, tetapi juga meraih predikat Terbaik Nasional — bukti bahwa pendampingan yang tekun di satu desa bisa berbicara di tingkat pusat.",
+      isi: "Batuah menjadi Desa Cantik terbaik se-Kalimantan Timur dan meraih predikat Terbaik Nasional.",
       desa: [{ nama: "Batuah", kecamatan: "Loa Janan", catatan: "" }],
       peringkat: "nasional", prestasi: "Terbaik se-Kaltim · Terbaik Nasional",
       rujukan: [
@@ -82,8 +82,8 @@ window.DESCAN = {
       ]
     },
     {
-      tahun: "2026", jumlah: 3, judul: "Tiga desa binaan, Sumber Sari melaju",
-      isi: "Mengikuti sasaran nasional tiga desa/kelurahan per kabupaten/kota, dan ketiganya sengaja dipilih dari satu kecamatan — Loa Kulu — agar pendampingan lebih efisien. Dicanangkan Wakil Gubernur Kalimantan Timur pada 13 Mei 2026. Sumber Sari meraih predikat Terbaik Nasional dan menjadi satu-satunya wakil Kalimantan Timur.",
+      tahun: "2026", jumlah: 3, judul: "Tiga desa di Kecamatan Loa Kulu",
+      isi: "Mengikuti sasaran nasional tiga desa/kelurahan per kabupaten/kota, dan ketiganya sengaja dipilih dari satu kecamatan (Loa Kulu) agar pendampingan lebih efisien. Dicanangkan Wakil Gubernur Kalimantan Timur pada 13 Mei 2026. Sumber Sari meraih predikat Terbaik Nasional dan menjadi satu-satunya wakil Kalimantan Timur.",
       desa: [
         { nama: "Sumber Sari",   kecamatan: "Loa Kulu", catatan: "Terbaik Nasional" },
         { nama: "Loa Kulu Kota", kecamatan: "Loa Kulu", catatan: "lokasi pencanangan" },
@@ -126,7 +126,7 @@ window.DESCAN = {
     "Ada aparat desa/kelurahan yang mampu mengoperasikan komputer tersebut."
   ],
   outputWajib: [
-    ["Monografi / profil desa", "Potret desa dalam angka: wilayah, penduduk, ekonomi, sarana. Menjadi rujukan pertama saat menyusun perencanaan."],
+    ["Monografi / profil desa", "Data wilayah, penduduk, ekonomi, dan sarana desa. Dipakai saat menyusun perencanaan."],
     ["Publikasi statistik desa", "Terbitan berkala berisi tabel dan analisis singkat, disusun sendiri oleh agen statistik desa."],
     ["Website berisi data desa", "Data yang sudah rapi dipublikasikan agar bisa dipakai warga, perangkat daerah, dan siapa pun."]
   ],
@@ -143,10 +143,10 @@ window.DESCAN = {
     ["Pengusulan dan penetapan desa", "BPS Kabupaten/Kota mengusulkan desa yang memenuhi syarat lewat BPS Provinsi; penetapannya melalui Keputusan Kepala BPS."],
     ["Pelatihan pembina", "Pembina BPS Provinsi dilatih BPS Pusat, lalu melatih pembina BPS Kabupaten/Kota. Berjenjang, lewat LMS Pusdiklat BPS."],
     ["Sosialisasi ke perangkat desa", "Program diperkenalkan kepada kepala desa dan perangkatnya; desa menunjuk agen statistik lewat SK."],
-    ["Pendampingan statistik", "Inti program: pendampingan bertahap mengikuti kurikulum — identifikasi kebutuhan, pengumpulan, pengolahan, analisis, penyajian, dan kualitas data."],
-    ["Monitoring", "Kemajuan dilaporkan pada dasbor monitoring; pembina memastikan tiap tahap benar-benar dikerjakan desa, bukan dikerjakan BPS."],
+    ["Pendampingan statistik", "Pendampingan bertahap mengikuti kurikulum: identifikasi kebutuhan, pengumpulan, pengolahan, analisis, penyajian, dan kualitas data."],
+    ["Monitoring", "Kemajuan dilaporkan pada dasbor monitoring; pembina memastikan tiap tahap dikerjakan sendiri oleh desa."],
     ["Penilaian berjenjang", "Penilaian mandiri oleh desa, verifikasi provinsi, evaluasi meja, evaluasi lapangan/daring, lalu pleno akhir."],
     ["Penganugerahan", "Penetapan predikat Desa Cantik dan pemilihan Desa Cantik Terbaik."],
-    ["Keberlanjutan", "Desa berpredikat tetap menghasilkan output statistik dan mengirimkannya ke BPS — pembinaan tidak berhenti di seremoni."]
+    ["Keberlanjutan", "Desa berpredikat tetap menghasilkan output statistik dan mengirimkannya ke BPS."]
   ]
 };
