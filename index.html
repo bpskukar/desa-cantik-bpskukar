@@ -19,32 +19,25 @@
 <meta name="apple-mobile-web-app-title" content="PINTAR Kukar">
 <meta name="mobile-web-app-capable" content="yes">
 <!-- Bingkai & tema bersama PINTAR Kukar: satu salinan di akar domain (repositori beranda) -->
-<script src="/assets/pintar.js?v=20261231b" data-situs="descan"></script>
+<script src="/assets/pintar.js?v=20261231c" data-situs="descan"></script>
 <link rel="preload" href="/assets/huruf/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/huruf/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/pintar.css?v=20261231b">
-<link rel="stylesheet" href="assets/dc.css?v=20261231b">
+<link rel="stylesheet" href="/assets/pintar.css?v=20261231c">
+<link rel="stylesheet" href="assets/dc.css?v=20261231c">
 </head>
 <body>
 
-<section class="hero">
-  <div class="hero__in hero__grid">
+<section class="hero hero--tumpu">
+  <div class="hero__in hero__baris">
     <div>
-      <p class="kicker">BPS Kabupaten Kutai Kartanegara · Desa Cinta Statistik</p>
-      <h1>Desa Cinta Statistik <em>Kutai Kartanegara</em></h1>
+      <h1>Desa Cinta Statistik Kutai Kartanegara</h1>
       <p class="lede">Desa Cinta Statistik (<b>Desa Cantik</b>) adalah program BPS untuk melatih perangkat desa mengumpulkan, mengolah, dan memakai data desanya. Halaman ini memuat desa binaan di Kutai Kartanegara, tahapan pembinaan, dan kelas statistik yang bisa diikuti siapa saja.</p>
-      <div class="hero__aksi">
-        <a class="btn" href="kelas.html">Mulai belajar di Kelas Statistik Desa</a>
-        <a class="btn btn--garis" href="#capaian">Lihat capaian Kukar</a>
-      </div>
     </div>
-    <aside class="hpanel" aria-label="Ringkasan capaian">
-      <p class="hpanel__j">Capaian Kutai Kartanegara</p>
-      <p class="hpanel__k">Pembinaan sejak 2022</p>
-      <div class="mini-grid" id="capaianAngka"></div>
-    </aside>
+    <div class="hero__aksi"><a class="btn" href="kelas.html">Buka Kelas Statistik Desa</a></div>
   </div>
 </section>
+
+<div class="wrap tumpu"><div class="papan" id="capaianAngka" aria-label="Ringkasan capaian"></div></div>
 
 <!-- ---------------- lini masa capaian ---------------- -->
 <section class="blok" id="capaian">
@@ -152,9 +145,9 @@
 
 <footer class="kaki"></footer>
 
-<script src="assets/capaian.js?v=20261231b"></script>
-<script src="assets/galeri.js?v=20261231b"></script>
-<script src="/katalog-data-bpskukar/assets/asisten.js?v=20261231b" defer></script>
+<script src="assets/capaian.js?v=20261231c"></script>
+<script src="assets/galeri.js?v=20261231c"></script>
+<script src="/katalog-data-bpskukar/assets/asisten.js?v=20261231c" defer></script>
 <script>
 (function () {
   "use strict";
@@ -164,12 +157,14 @@
   /* ---- angka ringkas ---- */
   var r = D.ringkas;
   el("capaianNote").textContent = r.catatan;
-  var mini = function (nilai, ket, kelas) { return '<div class="mini"><div class="mini__value' + (kelas || "") + '">' + esc(nilai) + '</div><div class="mini__label">' + esc(ket) + "</div></div>"; };
+  var petak = function (judul, nilai, ket, teks) {
+    return '<div class="papan__i"><span class="papan__l">' + judul + '</span><span class="papan__n' + (teks ? " papan__n--teks" : "") + '">' + esc(nilai) + '</span><span class="papan__k">' + ket + "</span></div>";
+  };
   el("capaianAngka").innerHTML =
-    mini(r.totalDesa, "desa & kelurahan dibina sejak " + r.tahunMulai) +
-    mini(r.juaraKaltim + "×", "terbaik se-Kalimantan Timur (2024, 2025, 2026)") +
-    mini(r.capaianNasional, "2025: Desa Batuah, Kec. Loa Janan", " mini__value--teks mini__value--emas") +
-    mini(r.capaianNasional, "2026: Desa Sumber Sari, Kec. Loa Kulu", " mini__value--teks mini__value--emas");
+    petak("Desa dan kelurahan binaan", r.totalDesa, "sejak " + r.tahunMulai) +
+    petak("Terbaik se-Kalimantan Timur", r.juaraKaltim + " kali", "2024, 2025, 2026") +
+    petak("Penghargaan 2025", r.capaianNasional, "Desa Batuah, Kec. Loa Janan", 1) +
+    petak("Penghargaan 2026", r.capaianNasional, "Desa Sumber Sari, Kec. Loa Kulu", 1);
 
   /* ---- lini masa ---- */
   el("linimasa").innerHTML = D.linimasa.map(function (t) {
