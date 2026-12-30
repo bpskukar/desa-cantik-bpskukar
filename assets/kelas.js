@@ -43,12 +43,12 @@
     if (jenis === "daftar") return "<ul class=\"daf\">" + b[1].map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
     if (jenis === "nomor")  return "<ol class=\"daf\">" + b[1].map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>";
     if (jenis === "kotak")  return '<div class="kotak"><div class="kotak__j">' + esc(b[1]) + "</div>" + b[2] + "</div>";
-    if (jenis === "hitung") return '<div class="kotak kotak--hitung"><div class="kotak__j">' + esc(b[1]) + "</div><pre>" +
+    if (jenis === "hitung") return '<div class="kotak kotak--hitung"><div class="kotak__j">' + esc(b[1]) + "</div><pre tabindex=\"0\">" +
       b[2].map(esc).join("\n") + "</pre></div>";
     if (jenis === "rumus")  return '<div class="rumus"><code>' + esc(b[1]) + "</code>" + (b[2] ? "<span>" + b[2] + "</span>" : "") + "</div>";
     if (jenis === "tabel") {
       var t = b[1];
-      return '<div class="tabel-bungkus"><table class="tabel"><thead><tr>' +
+      return '<div class="tabel-bungkus" tabindex="0" role="region" aria-label="Tabel"><table class="tabel"><thead><tr>' +
         t[0].map(function (x) { return "<th>" + esc(x) + "</th>"; }).join("") + "</tr></thead><tbody>" +
         t.slice(1).map(function (r) { return "<tr>" + r.map(function (x) { return "<td>" + x + "</td>"; }).join("") + "</tr>"; }).join("") +
         "</tbody></table></div>";
@@ -117,7 +117,7 @@
     var seri = urutanJalur(m), i = seri.indexOf(m);
     var p = majuModul(m.id);
 
-    el("pembaca").innerHTML =
+    el("pembaca").innerHTML = '<div class="baca__isi">' +
       '<nav class="remah"><a href="#">Semua modul</a> <span>›</span> ' + esc(JALUR[m.jalur].nama) +
         " <span>›</span> Modul " + (i + 1) + "</nav>" +
       '<article class="art"><div class="art__k art__k--' + JALUR[m.jalur].warna + '">' + esc(JALUR[m.jalur].nama) + " · Modul " + (i + 1) + " dari " + seri.length + "</div>" +
@@ -146,7 +146,11 @@
         (i > 0 ? '<a class="btn btn--polos btn--kecil" href="#modul/' + seri[i - 1].id + '">← ' + esc(seri[i - 1].judul) + "</a>" : '<span></span>') +
         (i < seri.length - 1 ? '<a class="btn btn--hijau btn--kecil" href="#modul/' + seri[i + 1].id + '">' + esc(seri[i + 1].judul) + " →</a>"
           : '<a class="btn btn--hijau btn--kecil" href="#">Selesai — kembali ke daftar modul</a>') +
-      "</nav></article>";
+      "</nav></article></div>" +
+      '<aside class="baca__sisi"><b>' + esc(JALUR[m.jalur].nama) + "</b><ol>" + seri.map(function (x) {
+        return '<li><a href="#modul/' + x.id + '"' + (x === m ? ' aria-current="page"' : "") + ">" + esc(x.judul) + (tuntas(x) ? " ✓" : "") + "</a></li>";
+      }).join("") + "</ol></aside>";
+    Array.prototype.forEach.call(el("pembaca").querySelectorAll("pre"), function (x) { x.tabIndex = 0; });   /* bisa digulir dengan papan ketik */
 
     AKTIF = m;
     document.title = m.judul + " · Kelas Statistik Desa";
