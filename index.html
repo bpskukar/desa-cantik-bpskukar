@@ -19,21 +19,25 @@
 <meta name="apple-mobile-web-app-title" content="PINTAR Kukar">
 <meta name="mobile-web-app-capable" content="yes">
 <!-- Bingkai & tema bersama PINTAR Kukar: satu salinan di akar domain (repositori beranda) -->
-<script src="/assets/pintar.js?v=20261231c" data-situs="descan"></script>
+<script src="/assets/pintar.js?v=20261231d" data-situs="descan"></script>
 <link rel="preload" href="/assets/huruf/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/huruf/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/pintar.css?v=20261231c">
-<link rel="stylesheet" href="assets/dc.css?v=20261231c">
+<link rel="stylesheet" href="/assets/pintar.css?v=20261231d">
+<link rel="stylesheet" href="assets/dc.css?v=20261231d">
 </head>
 <body>
 
 <section class="hero hero--tumpu">
-  <div class="hero__in hero__baris">
+  <div class="hero__in hero__dua">
     <div>
       <h1>Desa Cinta Statistik Kutai Kartanegara</h1>
       <p class="lede">Desa Cinta Statistik (<b>Desa Cantik</b>) adalah program BPS untuk melatih perangkat desa mengumpulkan, mengolah, dan memakai data desanya. Halaman ini memuat desa binaan di Kutai Kartanegara, tahapan pembinaan, dan kelas statistik yang bisa diikuti siapa saja.</p>
+      <div class="hero__aksi"><a class="btn" href="kelas.html">Buka Kelas Statistik Desa</a><a class="btn btn--garis" href="#galeri">Lihat galeri</a></div>
     </div>
-    <div class="hero__aksi"><a class="btn" href="kelas.html">Buka Kelas Statistik Desa</a></div>
+    <div class="hero__gambar petak-desa">
+      <div class="petak-desa__peta" id="petaDesa"></div>
+      <p class="hero__ket"><span><i class="tk tk--nas"></i>Terbaik Nasional</span><span><i class="tk tk--kaltim"></i>Terbaik se-Kaltim</span><span><i class="tk"></i>desa binaan lain</span></p>
+    </div>
   </div>
 </section>
 
@@ -145,9 +149,10 @@
 
 <footer class="kaki"></footer>
 
-<script src="assets/capaian.js?v=20261231c"></script>
-<script src="assets/galeri.js?v=20261231c"></script>
-<script src="/katalog-data-bpskukar/assets/asisten.js?v=20261231c" defer></script>
+<script src="/assets/gambar.js?v=20261231d"></script>
+<script src="assets/capaian.js?v=20261231d"></script>
+<script src="assets/galeri.js?v=20261231d"></script>
+<script src="/katalog-data-bpskukar/assets/asisten.js?v=20261231d" defer></script>
 <script>
 (function () {
   "use strict";
@@ -166,15 +171,32 @@
     petak("Penghargaan 2025", r.capaianNasional, "Desa Batuah, Kec. Loa Janan", 1) +
     petak("Penghargaan 2026", r.capaianNasional, "Desa Sumber Sari, Kec. Loa Kulu", 1);
 
+  /* ---- peta desa binaan ---- */
+  (function () {
+    var G = window.GAMBAR, w = el("petaDesa"); if (!G || !w) return;
+    /* letak nama: [x, y, rata]; angka ke-4 dan ke-5 = ujung garis penunjuk */
+    var NAMA = { "Pela": [532, 722, "middle"], "Kelurahan Maluhu": [706, 806, "end"], "Sumber Sari": [718, 845, "end"], "Ponoragan": [792, 800, "start", 788, 804], "Loa Kulu Kota": [806, 838, "start", 802, 838],
+      "Kelurahan Loa Janan Ulu": [791, 893, "start"], "Kelurahan Jawa": [838, 939, "start"], "Sungai Payang": [664, 931, "end"], "Loa Duri Ilir": [708, 992, "end", 712, 984], "Batuah": [776, 990, "start", 772, 982] };
+    var jenis = {}, tahun = {};
+    D.linimasa.forEach(function (t) { (t.desa || []).forEach(function (d) { tahun[d.nama] = t.tahun; jenis[d.nama] = t.peringkat === "nasional" && (t.desa.length === 1 || /Nasional/.test(d.catatan)) ? "nas" : t.peringkat === "kaltim" ? "kaltim" : ""; }); });
+    w.innerHTML = '<svg class="peta" viewBox="450 688 540 366" role="img" aria-label="Peta letak sepuluh desa dan kelurahan binaan di Kutai Kartanegara">' + G.KUKAR.d.map(function (k) { return '<path d="' + k[1] + '"/>'; }).join("") +
+      Object.keys(G.DESA).sort(function (a, b) { return (jenis[a] || "").length - (jenis[b] || "").length; }).map(function (n) {
+        var p = G.DESA[n], l = NAMA[n], j = jenis[n];
+        return '<g class="pin' + (j ? " pin--" + j : "") + '"><title>' + esc(n) + ", dibina " + esc(tahun[n]) + "</title>" + (l[3] ? '<line x1="' + p[0] + '" y1="' + p[1] + '" x2="' + l[3] + '" y2="' + l[4] + '"/>' : "") +
+          '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (j ? 7.5 : 5.5) + '"/><text x="' + l[0] + '" y="' + l[1] + '" text-anchor="' + l[2] + '">' + esc(n.replace("Kelurahan ", "")) + "</text></g>";
+      }).join("") + "</svg>";
+  })();
+
   /* ---- lini masa ---- */
   el("linimasa").innerHTML = D.linimasa.map(function (t) {
     var kelas = t.peringkat === "nasional" ? " is-puncak" : t.peringkat === "kaltim" ? " is-juara" : "";
     var desa = (t.desa || []).filter(function (d) { return d.nama; });
-    return '<div class="lini__i' + kelas + '">' +
+    return '<div class="lini__i' + kelas + (t.foto ? " ada-foto" : "") + '">' +
+      (t.foto ? '<figure class="lini__foto"><img src="assets/foto/' + esc(t.foto[0]) + '" alt="' + esc(t.foto[1]) + '" loading="lazy"></figure>' : "") +
       '<div class="lini__t">' + esc(t.tahun) + "</div>" +
       '<p class="lini__j">' + esc(t.judul) +
         (t.prestasi ? '<span class="lencana lencana--' + (t.peringkat === "nasional" ? "nas" : "kaltim") + '">' + esc(t.prestasi) + "</span>" : "") +
-        (t.berjalan ? '<span class="lencana lencana--kaltim">sedang berjalan</span>' : "") + "</p>" +
+        "</p>" +
       '<p class="lini__d">' + esc(t.isi) + "</p>" +
       (desa.length ? '<p class="lini__desa">Desa binaan: ' +
         desa.map(function (d) { return "<b>" + esc(d.nama) + "</b>" + (d.kecamatan ? " (Kec. " + esc(d.kecamatan) + ")" : ""); }).join(", ") + "</p>" : "") +
@@ -190,7 +212,6 @@
   var n = D.nasional;
   el("notaNasional").innerHTML = "<b>Dalam skala nasional.</b> Sepanjang 2021–2025 program ini sudah membina " + esc(n.dibina2125) +
     " desa/kelurahan di seluruh Indonesia, dan sasaran 2026 adalah " + esc(n.sasaran2026) +
-    ". Penganugerahan Desa Cantik Terbaik 2026 dijadwalkan " + esc(n.penganugerahan) +
     '. <span class="redup">Sumber: ' + esc(n.sumber) + "</span>";
 
   /* ---- daftar dari data ---- */
