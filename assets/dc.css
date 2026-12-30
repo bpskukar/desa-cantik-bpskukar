@@ -19,6 +19,16 @@ img { display:block; }
 h2.sec { font:800 clamp(1.3rem,2.2vw,1.55rem)/1.2 var(--f-disp); letter-spacing:-.022em; margin:0 0 6px; text-wrap:balance; }
 .sec__note { color:var(--ink-2); font-size:15px; margin:0 0 22px; max-width:70ch; }
 .hero__aksi .btn { white-space:nowrap; }
+.petak-desa__peta { aspect-ratio:540/366; margin:-14px calc(-1 * min(26px, var(--tepi))) 0; }
+.petak-desa .peta { height:100%; overflow:hidden; -webkit-mask:linear-gradient(180deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(90deg,transparent,#000 12%,#000 92%,transparent); -webkit-mask-composite:source-in; mask:linear-gradient(180deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(90deg,transparent,#000 12%,#000 92%,transparent); mask-composite:intersect; }
+.pin circle { fill:#fff; stroke:var(--bingkai); stroke-width:1.6; } .pin line { stroke:rgba(255,255,255,.75); stroke-width:1.1; }
+.pin text { font:600 15.5px/1 var(--f-disp); fill:#fff; paint-order:stroke; stroke:rgba(15,59,110,.75); stroke-width:3.5px; stroke-linejoin:round; }
+.pin--nas circle { fill:#FFC24B; stroke:#fff; stroke-width:2; } .pin--kaltim circle { fill:#4CC583; stroke:#fff; stroke-width:2; }
+.pin--nas text, .pin--kaltim text { font-weight:800; font-size:17px; }
+.petak-desa .hero__ket { display:flex; flex-wrap:wrap; gap:4px 18px; margin-top:12px; }
+.tk { display:inline-block; width:10px; height:10px; border-radius:50%; background:#fff; margin-right:7px; } .tk--nas { background:#FFC24B; } .tk--kaltim { background:#4CC583; }
+@media (max-width:860px) { .petak-desa__peta { margin:-6px calc(-1 * var(--tepi)) 0; } }
+@media (max-width:520px) { .pin text { font-size:20px; } .pin--nas text, .pin--kaltim text { font-size:22px; } }
 #capaianAngka { min-height:128px; } #capaianNote { min-height:72px; } #linimasa { min-height:677px; }   /* dipesan sejak awal: isi tidak bergeser saat angka terisi */
 
 .kartu { background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:24px; box-shadow:var(--bayang); }
@@ -37,9 +47,13 @@ h2.sec { font:800 clamp(1.3rem,2.2vw,1.55rem)/1.2 var(--f-disp); letter-spacing:
 .grid--3 { grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); }
 
 /* ---------------- lini masa capaian ---------------- */
-.lini { position:relative; display:grid; gap:26px; max-width:900px; }
+.lini { position:relative; display:grid; gap:26px; max-width:1040px; }
 .lini::before { content:""; position:absolute; left:27px; top:14px; bottom:14px; width:2px; background:var(--line-2); }
 .lini__i { position:relative; padding-left:80px; }
+.lini__i.ada-foto { min-height:150px; }
+.lini__foto { float:right; width:230px; margin:0 0 10px 28px; border-radius:var(--r-s); overflow:hidden; border:1px solid var(--line); }
+.lini__foto img { width:100%; aspect-ratio:3/2; object-fit:cover; scale:1.13; }   /* bingkai bawaan foto dipotong */
+@media (max-width:760px) { .lini__foto { float:none; width:100%; margin:0 0 12px; } }
 .lini__t { position:absolute; left:0; top:0; width:56px; height:30px; border-radius:999px; display:grid; place-items:center; background:var(--panel); border:2px solid var(--line-2); font:800 14px/1 var(--f-disp); color:var(--ink-2); }
 .lini__i.is-juara .lini__t { background:var(--rupa); border-color:var(--rupa); color:#fff; }
 .lini__i.is-puncak .lini__t { background:var(--emas); border-color:var(--emas); color:#2E1A05; }

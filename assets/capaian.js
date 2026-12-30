@@ -56,6 +56,7 @@ window.DESCAN = {
       isi: "Tahun ini satu desa yang dibina. Loa Duri Ilir menjadi Desa Cantik terbaik se-Kalimantan Timur.",
       desa: [{ nama: "Loa Duri Ilir", kecamatan: "Loa Janan", catatan: "" }],
       peringkat: "kaltim", prestasi: "Terbaik se-Kalimantan Timur",
+      foto: ["penghargaan-loa-duri-ilir.jpg", "Penyerahan penghargaan Desa Cantik kepada Desa Loa Duri Ilir, 2024"],
       rujukan: [
         { judul: "Desa Loa Duri Ilir Terpilih Desa Cantik Terbaik se-Kaltim Tahun 2024", penerbit: "Koran Kaltim", tanggal: "Februari 2025",
           url: "https://korankaltim.com/read/undefined/77569/desa-loa-duri-ilir-terpilih-desa-cantik-terbaik-se-kaltim-tahun-2024" },
@@ -68,7 +69,8 @@ window.DESCAN = {
     {
       tahun: "2025", jumlah: 1, judul: "Desa Batuah",
       isi: "Batuah menjadi Desa Cantik terbaik se-Kalimantan Timur dan meraih predikat Terbaik Nasional.",
-      desa: [{ nama: "Batuah", kecamatan: "Loa Janan", catatan: "" }],
+      desa: [{ nama: "Batuah", kecamatan: "Loa Janan", catatan: "Terbaik Nasional" }],
+      foto: ["penghargaan-batuah-bps-ri.jpg", "Delegasi Desa Batuah menerima penghargaan di kantor BPS RI, 2025"],
       peringkat: "nasional", prestasi: "Terbaik se-Kaltim · Terbaik Nasional",
       rujukan: [
         { judul: "Desa Batuah Kukar Buktikan Tata Kelola Data Terbaik, Raih Penghargaan Desa Cantik BPS RI", penerbit: "Berita Kaltim", tanggal: "29 Oktober 2025",
@@ -90,7 +92,6 @@ window.DESCAN = {
         { nama: "Ponoragan",     kecamatan: "Loa Kulu", catatan: "" }
       ],
       peringkat: "nasional", prestasi: "Terbaik se-Kaltim · Terbaik Nasional",
-      berjalan: true,
       rujukan: [
         { judul: "Sumber Sari Masuk 15 Besar Nasional Desa Cantik", penerbit: "Berita Alternatif", tanggal: "9 September 2026",
           url: "https://www.beritaalternatif.com/sumber-sari-masuk-15-besar-nasional-desa-cantik/" },
@@ -113,7 +114,6 @@ window.DESCAN = {
     dibina2125: "2.430",
     targetAkumulatif: [["2026", "3.618"], ["2027", "4.158"], ["2028", "4.698"], ["2029", "5.238"]],
     sasaran2026: "3 desa/kelurahan di setiap kabupaten/kota se-Indonesia",
-    penganugerahan: "26 September 2026",
     sumber: "Materi Penjelasan Umum Program Desa Cantik 2026, BPS RI."
   },
 

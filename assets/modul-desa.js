@@ -53,7 +53,7 @@ window.MODUL_DESA = [
       ["Target akumulatif 2029", "5.238 desa/kelurahan"]]],
     ["h", "Lima tahapan dan jadwalnya"],
     ["p", "Program berjalan dalam lima tahapan berurutan: <b>koordinasi dan sosialisasi → identifikasi kondisi dan potensi desa → perencanaan program/kegiatan → pelaksanaan kegiatan → monitoring dan evaluasi</b>. Sejak 2026 pembinaan dan pendampingan dijadwalkan <b>3–4 bulan</b>, diutamakan terintegrasi di kantor kecamatan untuk seluruh desa binaan agar lebih efisien."],
-    ["p", "Penilaian berlangsung berjenjang: penilaian mandiri → verifikasi provinsi → <i>desk evaluation</i> → <i>field/online evaluation</i> → pleno akhir. Penganugerahan Desa Cantik Terbaik 2026 dijadwalkan <b>26 September 2026</b>."],
+    ["p", "Penilaian berlangsung berjenjang: penilaian mandiri → verifikasi provinsi → <i>desk evaluation</i> → <i>field/online evaluation</i> → pleno akhir."],
     ["h", "Setelah berpredikat, selesai?"],
     ["p", "Tidak. Desa yang sudah berpredikat diharapkan terus berkegiatan dan mengirim output statistiknya ke BPS Kabupaten/Kota, diteruskan ke BPS Provinsi hingga BPS Pusat melalui <b>CAWI</b>. Pembina memantau seluruh desa binaan di wilayahnya, baik langsung maupun daring."],
     ["sumber", "Materi <i>Penjelasan Umum Program Desa Cantik 2026</i> dan <i>Tata Kelola, Skema Pembinaan dan Pendampingan Desa Cantik 2026</i>, BPS RI."]
